@@ -1,0 +1,11 @@
+# Environment & secrets
+.env
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Streamlit local secrets
+.streamlit/secrets.toml
