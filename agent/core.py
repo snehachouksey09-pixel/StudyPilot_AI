@@ -270,7 +270,7 @@ class StudyPilotAgent:
                 )
 
             # 3. Feed tool results back to Gemini for observation and next step
-            contents.append(types.Content(role="tool", parts=tool_response_parts))
+            contents.append(types.Content(role="user", parts=tool_response_parts))
 
         return {
             "reply": (
